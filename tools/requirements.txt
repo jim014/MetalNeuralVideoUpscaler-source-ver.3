@@ -1,0 +1,6 @@
+# Reproducible Core ML conversion environment.
+# Keep exactly one NumPy ABI across PyTorch and coremltools.
+# Python 3.14 is the host/launcher; these wheels run in the isolated compatibility runtime.
+numpy==1.26.4
+coremltools==8.3.0
+torch==2.5.0
